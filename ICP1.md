@@ -70,3 +70,6 @@ www.w3schools.com
 
 [Stackoverflow](https://stackoverflow.com/questions/931092/reverse-a-string-in-python)
 
+Find the ICP partner Sai Sampath Kumar(class id : 32) git hub link in the below section
+
+[SaiSampath_WikiLink](https://github.com/saisampathkumar/Python/wiki/In-class-Programming-1)
