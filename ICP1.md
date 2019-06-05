@@ -9,35 +9,56 @@ class id : 32
 # Objective
 The objective of this ICP is below 
 * State the difference Python 2 and Python 3 Versions
-* We need to write the python Programme by taking the input string and delete atleat two characters,reverse the resultant String
-* Take the two Numbers and Perform the Arthmatic Operations on them.
+* We need to write the python Program by taking the input string and delete atleast two characters,reverse the resultant String
+* Take the two Numbers and Perform the Arthimatic Operations on them.
 * Take a whole sentence as string and replace each occurence of 'python' with 'pythons' with out Regex
 
-# Input
-StateId : CA
-
-City : San Diego
-
-# Output
-
-The below image is initial screen of page
-
-![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP2/Documentation/weatherdetails_initial%20Page.png)
-
-Final output screen is below
-
-![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP2/Documentation/Weather_Details.png)
-
 # Code Explanation
-I have included two text boxes for stateId,city and get weather button to call AngularJS Api.In AngularJS Api ng-model used to bind the input data from text field to variables and ng-repeat is used to dispaly the data.Once AngularJS call is Succeed we will get the response of weather data which we need to display on Screen using Tabular format.
+
+1. Python Program for Input String and delete atleast two characters,reverse the resultant String
+
+## Code Snippet
+
+![](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/blob/master/ICP1/Documents/ReverseString_Code.PNG)
+
+In the above code I take sample string as input and gave two characters to remove from string using the replace() method then reverse the string using [::-1] command.The output for this code is below 
+
+## Output
+
+![](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/blob/master/ICP1/Documents/ReverseString_Output.PNG)
+
+2. Python Program to perform Arthimatic operations on two Numbers
+
+## Code Snippet 
+
+![](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/blob/master/ICP1/Documents/ArthimaticOperation_Code.PNG)
+
+In the above code snippet take two numbers as input and perform Arthimatic operations like Addition,Substraction,Multiplication and division on them.The output is below 
+
+## Output 
+
+![](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/blob/master/ICP1/Documents/ArthimaticOperation_Output.PNG)
+
+3.Python Program that accepts whole sentence as string and replace each occurence of 'python' with 'pythons' with out Regex
+
+## Code snippet
+
+![](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/blob/master/ICP1/Documents/StringExample_Code.PNG)
+
+In this take the whole sentence as input and check for the word 'python' in the sentence using find() method.If the word present in the sentence then it will return index number otherwise system will return -1.if the index number is not equal to -1 then concatenate "s" with word what we are checking from sentence and print the whole sentence.Output is below 
+
+## Output
+
+![](https://github.com/amngb95/PythonProgrammingAndDeepLearning_ICPS/blob/master/ICP1/Documents/StringExample_Output.PNG)
+
+4.Difference Between Python 2 and Python 3 Versions 
+* Print statement : if we want to print statement in python2 we use print "hello world" and in python3 we use print("Hello World")
+* Division Operator : If we are executing the python 3 code in python 2, it can be dangerous if integer division changes it doesn’t raise any error. It is preferred to use the floating value (like 7.0/5 or 7/5.0) to get the expected result when Executing our code.
+* Unicode : In Python 2, implicit str type is ASCII. But in Python 3 implicit str type is Unicode.  
 
 # Conclusion
 
-Finally web Page is Created for getting Weather details shown in output screen Using AngularJS.
+Finally all programs are executed successfully and got the required output.
 
 # References
 www.w3schools.com,https://api.wunderground.com,stackoverflow.com
-
-Find the ICP partner Jaya Prakash(class id : 42) git hub link in the below section
-
-https://github.com/PrakashRavella/CS5551_Team_06_ICP
