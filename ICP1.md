@@ -1,4 +1,4 @@
-[Stackoverflow](https://stackoverflow.com/questions/931092/reverse-a-string-in-python)# Team Details 
+# Team Details 
 1.Member name : Anvesh Mandadi
 
 class id : 24
@@ -68,4 +68,5 @@ Finally all programs are executed successfully and got the required output.
 # References
 www.w3schools.com
 
-stackoverflow.com
+[Stackoverflow](https://stackoverflow.com/questions/931092/reverse-a-string-in-python)
+
